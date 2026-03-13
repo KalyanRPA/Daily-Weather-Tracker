@@ -1,0 +1,6 @@
+{
+  "Name": "Daily Weather Tracker",
+  "ProjectType": "Process",
+  "Description": "An automation bot built in UiPath that fetches daily weather data (temperature, humidity, and wind) for a given location, logs it into an Excel file with timestamp, and displays the information in a message box.",
+  "MainFile": "Main.xaml"
+}

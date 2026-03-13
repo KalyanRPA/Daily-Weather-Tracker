@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GsNPctzkGUCgb_W_9DmveA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="8fec1fcf-a996-476d-8776-cfd88adbde65" CvType="AnyWordGroup" DesignTimeRectangle="537, 517, 54, 17" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='wob_ws' tag='SPAN' /&gt;" Guid="1dc46407-bdf4-43ff-87da-1285be5f3623" ScopeSelectorArgument="&lt;html app='chrome.exe' title='tirunelveli temperature - Google Search' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8fec1fcf-a996-476d-8776-cfd88adbde65" CvTextArea="492, 517, 99, 16" CvTextArgument="Wind: 13 km/h" CvType="Text" DesignTimeRectangle="495, 516, 121, 20" FuzzySelectorArgument="&lt;webctrl aaname='Wind: ' parentid='wob_wc' tag='DIV' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Wind: 13 km/h' /&gt;" Guid="550a1193-1afb-4e95-94ad-2d6251bfd4dd" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d6af15cb61517bb02c11b6cdd8ff31ca.jpg" xmlns="">0QH3zfSX0RUGP0eCL-ZmmGw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

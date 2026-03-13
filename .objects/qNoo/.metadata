@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Google",
+  "Type": "App",
+  "Id": "qNoo1lILTkarWxyNbU1zUQ",
+  "Reference": "21GzlqidIECbNTAZ5VqoxQ/qNoo1lILTkarWxyNbU1zUQ",
+  "Created": "2026-03-12T06:48:19.3399134Z",
+  "Updated": "2026-03-12T06:48:19.3399134Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

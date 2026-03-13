@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Humidity 43%",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ukN0m-pknUym73Bc3mRw-w",
+  "Reference": "21GzlqidIECbNTAZ5VqoxQ/ukN0m-pknUym73Bc3mRw-w",
+  "ParentRef": "21GzlqidIECbNTAZ5VqoxQ/1U793I_thU-iZhiQx8EDFQ",
+  "Created": "2026-03-12T06:51:44.7780358Z",
+  "Updated": "2026-03-12T06:51:44.7780358Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

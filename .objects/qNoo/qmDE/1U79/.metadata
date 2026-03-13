@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Google",
+  "Type": "Screen",
+  "Id": "1U793I_thU-iZhiQx8EDFQ",
+  "Reference": "21GzlqidIECbNTAZ5VqoxQ/1U793I_thU-iZhiQx8EDFQ",
+  "ParentRef": "21GzlqidIECbNTAZ5VqoxQ/qmDEPRYWBk-GpdnU_u0BuQ",
+  "Created": "2026-03-12T06:48:19.6917372Z",
+  "Updated": "2026-03-12T06:48:19.6917372Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
